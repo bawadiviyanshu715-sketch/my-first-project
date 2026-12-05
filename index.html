@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diviyanshu Bawa — Java Developer &amp; B.Tech Student</title>
+  <meta name="description" content="Editorial portfolio of Diviyanshu Bawa, a B.Tech student and Java developer building Java web applications and interactive learning tools.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="wordmark">Diviyanshu Bawa</a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-heading" class="hero-name">Diviyanshu Bawa</h1>
+          <p class="hero-role">B.Tech student &middot; Java developer</p>
+          <p class="hero-intro">
+            I design and build server-side Java web applications alongside interactive learning tools that turn abstract algorithms into clear, step-by-step decisions.
+          </p>
+          <div class="hero-actions">
+            <a href="#work" class="btn-primary">Explore my work</a>
+            <!-- TODO: Replace with your GitHub profile URL -->
+            <a href="https://github.com/" class="text-link" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+
+        <div class="hero-demo">
+          <figure class="demo-figure" aria-labelledby="demo-caption">
+            <div class="demo-header">
+              <p class="demo-eyebrow">TraceCraft AI &middot; Live algorithm trace</p>
+              <figcaption id="demo-caption" class="demo-title">Binary search &middot; Target 31</figcaption>
+            </div>
+
+            <div
+              id="array-region"
+              class="array-region"
+              role="region"
+              aria-label="Sorted array for binary search, indices 0 through 8"
+              tabindex="0"
+            >
+              <ol class="array-track" id="array-track">
+                <!-- Populated on load and fallback static values kept synced by script.js -->
+                <li class="array-cell" data-state="range">
+                  <span class="cell-index">0</span>
+                  <span class="cell-value">3</span>
+                  <span class="cell-role">low</span>
+                </li>
+                <li class="array-cell" data-state="range">
+                  <span class="cell-index">1</span>
+                  <span class="cell-value">8</span>
+                  <span class="cell-role">range</span>
+                </li>
+                <li class="array-cell" data-state="range">
+                  <span class="cell-index">2</span>
+                  <span class="cell-value">12</span>
+                  <span class="cell-role">range</span>
+                </li>
+                <li class="array-cell" data-state="range">
+                  <span class="cell-index">3</span>
+                  <span class="cell-value">17</span>
+                  <span class="cell-role">range</span>
+                </li>
+                <li class="array-cell" data-state="range">
+                  <span class="cell-index">4</span>
+                  <span class="cell-value">23</span>
+                  <span class="cell-role">range</span>
+                </li>
+                <li class="array-cell" data-state="range">
+                  <span class="cell-index">5</span>
+                  <span class="cell-value">31</span>
+                  <span class="cell-role">range</span>
+                </li>
+                <li class="array-cell" data-state="range">
+                  <span class="cell-index">6</span>
+                  <span class="cell-value">38</span>
+                  <span class="cell-role">range</span>
+                </li>
+                <li class="array-cell" data-state="range">
+                  <span class="cell-index">7</span>
+                  <span class="cell-value">42</span>
+                  <span class="cell-role">range</span>
+                </li>
+                <li class="array-cell" data-state="range">
+                  <span class="cell-index">8</span>
+                  <span class="cell-value">56</span>
+                  <span class="cell-role">high</span>
+                </li>
+              </ol>
+            </div>
+
+            <dl class="demo-readout">
+              <div class="readout-item">
+                <dt>Active range</dt>
+                <dd id="demo-range" class="mono-val">0–8 (3 to 56)</dd>
+              </div>
+              <div class="readout-item">
+                <dt>Current midpoint</dt>
+                <dd id="demo-midpoint" class="mono-val">&mdash;</dd>
+              </div>
+              <div class="readout-item">
+                <dt>Step</dt>
+                <dd id="demo-step-count" class="mono-val">0 of 3</dd>
+              </div>
+            </dl>
+
+            <p id="demo-explanation" class="demo-explanation" aria-live="polite">
+              Ready to search indices 0–8 for 31. Select Next step to inspect the first midpoint.
+            </p>
+
+            <div class="demo-controls">
+              <button type="button" id="demo-next" class="btn-control btn-control-primary">Next step</button>
+              <button type="button" id="demo-reset" class="btn-control">Reset</button>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-index">01</p>
+          <h2 id="work-heading">Selected Work</h2>
+        </div>
+
+        <article class="work-feature" aria-labelledby="tracecraft-heading">
+          <div class="work-feature-head">
+            <div>
+              <p class="work-kicker">Featured project &middot; Algorithm learning tool</p>
+              <h3 id="tracecraft-heading" class="work-title">TraceCraft AI</h3>
+            </div>
+            <!-- TODO: Replace with your TraceCraft AI repository URL -->
+            <a href="https://github.com/" class="text-link work-link" target="_blank" rel="noopener noreferrer">View source</a>
+          </div>
+
+          <div class="work-feature-body">
+            <div class="work-column">
+              <h4 class="work-subhead">The learning problem</h4>
+              <p>
+                Learners often memorize algorithm code without understanding how pointers move, which elements are ruled out at each branch, or why an invariant holds when inputs shrink.
+              </p>
+            </div>
+            <div class="work-column">
+              <h4 class="work-subhead">Guided-hint approach</h4>
+              <p>
+                Instead of revealing a finished trace all at once, TraceCraft AI isolates the active search range, highlights one comparison at a time, and explains why the left or right half is discarded next.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-row" aria-labelledby="lms-heading">
+          <div class="work-row-main">
+            <div class="work-row-title-group">
+              <h3 id="lms-heading" class="work-row-title">Library Management System</h3>
+              <p class="work-status">In progress</p>
+            </div>
+            <p class="work-row-desc">
+              A server-rendered library application managing book inventory, member circulation records, and relational database persistence.
+            </p>
+          </div>
+          <ul class="stack-list" aria-label="Technology stack">
+            <li>Java</li>
+            <li>Servlets</li>
+            <li>Hibernate</li>
+            <li>MySQL</li>
+            <li>Thymeleaf</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-index">02</p>
+          <h2 id="about-heading">About</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-bio">
+            <p>
+              I am Diviyanshu Bawa, a B.Tech student and Java developer interested in dependable backend systems and clarity-first educational software.
+            </p>
+            <p>
+              Most of my engineering work centers on structured Java web applications—connecting Servlets, Hibernate ORM, MySQL schemas, and Thymeleaf templates—alongside interactive browser tools that help students reason through core algorithms step by step.
+            </p>
+          </div>
+
+          <div class="about-skills">
+            <h3 class="skills-heading">Technical profile</h3>
+            <dl class="skills-list">
+              <div class="skills-row">
+                <dt>Languages</dt>
+                <dd>Java, SQL, HTML, CSS, JavaScript</dd>
+              </div>
+              <div class="skills-row">
+                <dt>Backend &amp; Persistence</dt>
+                <dd>Servlets, Hibernate, MySQL, Thymeleaf</dd>
+              </div>
+              <div class="skills-row">
+                <dt>Core Focus</dt>
+                <dd>Data structures &amp; algorithms, relational modeling, interactive learning tools</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <p class="footer-index">03 &middot; Contact</p>
+        <h2 class="footer-heading">Get in touch</h2>
+        <p class="footer-lead">
+          Open to Java backend internships, project collaborations, and conversations around developer tools.
+        </p>
+        <!-- TODO: Replace with your real email address -->
+        <a href="mailto:diviyanshu.bawa@example.com" class="contact-email">diviyanshu.bawa@example.com</a>
+      </div>
+
+      <div class="footer-bottom">
+        <ul class="footer-links" aria-label="External profiles">
+          <!-- TODO: Replace with your real GitHub and LinkedIn profile URLs -->
+          <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+        <div class="footer-meta">
+          <span>Diviyanshu Bawa &middot; B.Tech student &middot; Java developer</span>
+          <a href="#top" class="footer-top-link">Back to top</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
